@@ -1,41 +1,41 @@
 {
   "season": 2026,
-  "generatedAt": "2026-11-22",
+  "generatedAt": "2026-11-30",
   "lastGp": {
-    "name": "United States - Las Vegas",
-    "shortName": "Las Vegas",
-    "date": "2026-11-21",
-    "isSprint": false,
-    "winner": {
-      "name": "Max Verstappen",
-      "team": "Red Bull Racing"
-    }
-  },
-  "nextGp": {
     "name": "Qatar",
     "shortName": "Lusail",
     "date": "2026-11-29",
-    "raceStartUtc": "2026-11-29T16:00:00Z",
+    "isSprint": false,
+    "winner": {
+      "name": "Andrea Kimi Antonelli",
+      "team": "Mercedes"
+    }
+  },
+  "nextGp": {
+    "name": "United Arab Emirates",
+    "shortName": "Yas Marina",
+    "date": "2026-12-06",
+    "raceStartUtc": "2026-12-06T13:00:00Z",
     "isSprint": false
   },
   "kpis": {
     "leader": {
       "name": "Andrea Kimi Antonelli",
       "team": "Mercedes",
-      "points": 402
+      "points": 427
     },
     "second": {
       "name": "Max Verstappen",
       "team": "Red Bull Racing",
-      "points": 304
+      "points": 316
     },
-    "leaderGap": 98,
+    "leaderGap": 111,
     "lastWinner": {
-      "name": "Max Verstappen",
-      "team": "Red Bull Racing",
-      "gp": "United States - Las Vegas"
+      "name": "Andrea Kimi Antonelli",
+      "team": "Mercedes",
+      "gp": "Qatar"
     },
-    "raceCount": 21,
+    "raceCount": 22,
     "totalRaces": 23
   },
   "standings": {
@@ -45,8 +45,8 @@
         "shortName": "A. Kimi Antonelli",
         "team": "Mercedes",
         "image": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/K/ANDANT01_Kimi_Antonelli/andant01.png.transform/1col/image.png",
-        "points": 402,
-        "deltaLastGp": 12,
+        "points": 427,
+        "deltaLastGp": 25,
         "progress": [
           {
             "gp": "Australia",
@@ -173,6 +173,12 @@
             "shortName": "Las Vegas",
             "gain": 12,
             "cumulative": 402
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 25,
+            "cumulative": 427
           }
         ],
         "rank": 1,
@@ -183,8 +189,8 @@
         "shortName": "M. Verstappen",
         "team": "Red Bull Racing",
         "image": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/M/MAXVER01_Max_Verstappen/maxver01.png.transform/1col/image.png",
-        "points": 304,
-        "deltaLastGp": 25,
+        "points": 316,
+        "deltaLastGp": 12,
         "progress": [
           {
             "gp": "Australia",
@@ -311,156 +317,24 @@
             "shortName": "Las Vegas",
             "gain": 25,
             "cumulative": 304
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 12,
+            "cumulative": 316
           }
         ],
         "rank": 2,
-        "leaderGap": -98
-      },
-      {
-        "name": "Lewis Hamilton",
-        "shortName": "L. Hamilton",
-        "team": "Ferrari",
-        "image": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/L/LEWHAM01_Lewis_Hamilton/lewham01.png.transform/1col/image.png",
-        "points": 267,
-        "deltaLastGp": 6,
-        "progress": [
-          {
-            "gp": "Australia",
-            "shortName": "Australia",
-            "gain": 12,
-            "cumulative": 12
-          },
-          {
-            "gp": "China",
-            "shortName": "China",
-            "gain": 21,
-            "cumulative": 33
-          },
-          {
-            "gp": "Japan",
-            "shortName": "Japan",
-            "gain": 8,
-            "cumulative": 41
-          },
-          {
-            "gp": "United States - Miami Gardens",
-            "shortName": "Miami",
-            "gain": 10,
-            "cumulative": 51
-          },
-          {
-            "gp": "Canada",
-            "shortName": "Canada",
-            "gain": 21,
-            "cumulative": 72
-          },
-          {
-            "gp": "Monaco",
-            "shortName": "Monaco",
-            "gain": 18,
-            "cumulative": 90
-          },
-          {
-            "gp": "Spain",
-            "shortName": "Barcelona",
-            "gain": 25,
-            "cumulative": 115
-          },
-          {
-            "gp": "Austria",
-            "shortName": "Austria",
-            "gain": 10,
-            "cumulative": 125
-          },
-          {
-            "gp": "United Kingdom",
-            "shortName": "Silverstone",
-            "gain": 22,
-            "cumulative": 147
-          },
-          {
-            "gp": "Belgium",
-            "shortName": "Spa",
-            "gain": 12,
-            "cumulative": 159
-          },
-          {
-            "gp": "Hungary",
-            "shortName": "Hungaroring",
-            "gain": 10,
-            "cumulative": 169
-          },
-          {
-            "gp": "Netherlands",
-            "shortName": "Zandvoort",
-            "gain": 14,
-            "cumulative": 183
-          },
-          {
-            "gp": "Italy - Monza",
-            "shortName": "Monza",
-            "gain": 8,
-            "cumulative": 191
-          },
-          {
-            "gp": "Spain - Madrid",
-            "shortName": "Madrid",
-            "gain": 0,
-            "cumulative": 191
-          },
-          {
-            "gp": "Azerbaijan",
-            "shortName": "Baku",
-            "gain": 8,
-            "cumulative": 199
-          },
-          {
-            "gp": "Bahrain",
-            "shortName": "Sepang",
-            "gain": 15,
-            "cumulative": 214
-          },
-          {
-            "gp": "Singapore",
-            "shortName": "Singapore",
-            "gain": 15,
-            "cumulative": 229
-          },
-          {
-            "gp": "United States - Austin",
-            "shortName": "Austin",
-            "gain": 12,
-            "cumulative": 241
-          },
-          {
-            "gp": "Mexico",
-            "shortName": "Mexico",
-            "gain": 18,
-            "cumulative": 259
-          },
-          {
-            "gp": "Brazil",
-            "shortName": "Interlagos",
-            "gain": 2,
-            "cumulative": 261
-          },
-          {
-            "gp": "United States - Las Vegas",
-            "shortName": "Las Vegas",
-            "gain": 6,
-            "cumulative": 267
-          }
-        ],
-        "rank": 3,
-        "leaderGap": -135
+        "leaderGap": -111
       },
       {
         "name": "George Russell",
         "shortName": "G. Russell",
         "team": "Mercedes",
         "image": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/G/GEORUS01_George_Russell/georus01.png.transform/1col/image.png",
-        "points": 264,
-        "deltaLastGp": 2,
+        "points": 282,
+        "deltaLastGp": 18,
         "progress": [
           {
             "gp": "Australia",
@@ -587,18 +461,168 @@
             "shortName": "Las Vegas",
             "gain": 2,
             "cumulative": 264
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 18,
+            "cumulative": 282
+          }
+        ],
+        "rank": 3,
+        "leaderGap": -145
+      },
+      {
+        "name": "Lewis Hamilton",
+        "shortName": "L. Hamilton",
+        "team": "Ferrari",
+        "image": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/L/LEWHAM01_Lewis_Hamilton/lewham01.png.transform/1col/image.png",
+        "points": 275,
+        "deltaLastGp": 8,
+        "progress": [
+          {
+            "gp": "Australia",
+            "shortName": "Australia",
+            "gain": 12,
+            "cumulative": 12
+          },
+          {
+            "gp": "China",
+            "shortName": "China",
+            "gain": 21,
+            "cumulative": 33
+          },
+          {
+            "gp": "Japan",
+            "shortName": "Japan",
+            "gain": 8,
+            "cumulative": 41
+          },
+          {
+            "gp": "United States - Miami Gardens",
+            "shortName": "Miami",
+            "gain": 10,
+            "cumulative": 51
+          },
+          {
+            "gp": "Canada",
+            "shortName": "Canada",
+            "gain": 21,
+            "cumulative": 72
+          },
+          {
+            "gp": "Monaco",
+            "shortName": "Monaco",
+            "gain": 18,
+            "cumulative": 90
+          },
+          {
+            "gp": "Spain",
+            "shortName": "Barcelona",
+            "gain": 25,
+            "cumulative": 115
+          },
+          {
+            "gp": "Austria",
+            "shortName": "Austria",
+            "gain": 10,
+            "cumulative": 125
+          },
+          {
+            "gp": "United Kingdom",
+            "shortName": "Silverstone",
+            "gain": 22,
+            "cumulative": 147
+          },
+          {
+            "gp": "Belgium",
+            "shortName": "Spa",
+            "gain": 12,
+            "cumulative": 159
+          },
+          {
+            "gp": "Hungary",
+            "shortName": "Hungaroring",
+            "gain": 10,
+            "cumulative": 169
+          },
+          {
+            "gp": "Netherlands",
+            "shortName": "Zandvoort",
+            "gain": 14,
+            "cumulative": 183
+          },
+          {
+            "gp": "Italy - Monza",
+            "shortName": "Monza",
+            "gain": 8,
+            "cumulative": 191
+          },
+          {
+            "gp": "Spain - Madrid",
+            "shortName": "Madrid",
+            "gain": 0,
+            "cumulative": 191
+          },
+          {
+            "gp": "Azerbaijan",
+            "shortName": "Baku",
+            "gain": 8,
+            "cumulative": 199
+          },
+          {
+            "gp": "Bahrain",
+            "shortName": "Sepang",
+            "gain": 15,
+            "cumulative": 214
+          },
+          {
+            "gp": "Singapore",
+            "shortName": "Singapore",
+            "gain": 15,
+            "cumulative": 229
+          },
+          {
+            "gp": "United States - Austin",
+            "shortName": "Austin",
+            "gain": 12,
+            "cumulative": 241
+          },
+          {
+            "gp": "Mexico",
+            "shortName": "Mexico",
+            "gain": 18,
+            "cumulative": 259
+          },
+          {
+            "gp": "Brazil",
+            "shortName": "Interlagos",
+            "gain": 2,
+            "cumulative": 261
+          },
+          {
+            "gp": "United States - Las Vegas",
+            "shortName": "Las Vegas",
+            "gain": 6,
+            "cumulative": 267
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 8,
+            "cumulative": 275
           }
         ],
         "rank": 4,
-        "leaderGap": -138
+        "leaderGap": -152
       },
       {
         "name": "Lando Norris",
         "shortName": "L. Norris",
         "team": "McLaren",
         "image": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/L/LANNOR01_Lando_Norris/lannor01.png.transform/1col/image.png",
-        "points": 264,
-        "deltaLastGp": 18,
+        "points": 274,
+        "deltaLastGp": 10,
         "progress": [
           {
             "gp": "Australia",
@@ -725,18 +749,24 @@
             "shortName": "Las Vegas",
             "gain": 18,
             "cumulative": 264
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 10,
+            "cumulative": 274
           }
         ],
         "rank": 5,
-        "leaderGap": -138
+        "leaderGap": -153
       },
       {
         "name": "Charles Leclerc",
         "shortName": "C. Leclerc",
         "team": "Ferrari",
         "image": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/C/CHALEC01_Charles_Leclerc/chalec01.png.transform/1col/image.png",
-        "points": 250,
-        "deltaLastGp": 1,
+        "points": 256,
+        "deltaLastGp": 6,
         "progress": [
           {
             "gp": "Australia",
@@ -863,17 +893,23 @@
             "shortName": "Las Vegas",
             "gain": 1,
             "cumulative": 250
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 6,
+            "cumulative": 256
           }
         ],
         "rank": 6,
-        "leaderGap": -152
+        "leaderGap": -171
       },
       {
         "name": "Oscar Piastri",
         "shortName": "O. Piastri",
         "team": "McLaren",
         "image": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/O/OSCPIA01_Oscar_Piastri/oscpia01.png.transform/1col/image.png",
-        "points": 167,
+        "points": 182,
         "deltaLastGp": 15,
         "progress": [
           {
@@ -1001,18 +1037,24 @@
             "shortName": "Las Vegas",
             "gain": 15,
             "cumulative": 167
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 15,
+            "cumulative": 182
           }
         ],
         "rank": 7,
-        "leaderGap": -235
+        "leaderGap": -245
       },
       {
         "name": "Isack Hadjar",
         "shortName": "I. Hadjar",
         "team": "Red Bull Racing",
         "image": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/I/ISAHAD01_Isack_Hadjar/isahad01.png.transform/1col/image.png",
-        "points": 122,
-        "deltaLastGp": 0,
+        "points": 126,
+        "deltaLastGp": 4,
         "progress": [
           {
             "gp": "Australia",
@@ -1139,18 +1181,24 @@
             "shortName": "Las Vegas",
             "gain": 0,
             "cumulative": 122
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 4,
+            "cumulative": 126
           }
         ],
         "rank": 8,
-        "leaderGap": -280
+        "leaderGap": -301
       },
       {
         "name": "Liam Lawson",
         "shortName": "L. Lawson",
         "team": "Racing Bulls",
         "image": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/L/LIALAW01_Liam_Lawson/lialaw01.png.transform/1col/image.png",
-        "points": 89,
-        "deltaLastGp": 0,
+        "points": 91,
+        "deltaLastGp": 2,
         "progress": [
           {
             "gp": "Australia",
@@ -1277,10 +1325,16 @@
             "shortName": "Las Vegas",
             "gain": 0,
             "cumulative": 89
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 2,
+            "cumulative": 91
           }
         ],
         "rank": 9,
-        "leaderGap": -313
+        "leaderGap": -336
       },
       {
         "name": "Pierre Gasly",
@@ -1288,7 +1342,7 @@
         "team": "Alpine",
         "image": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/P/PIEGAS01_Pierre_Gasly/piegas01.png.transform/1col/image.png",
         "points": 52,
-        "deltaLastGp": 10,
+        "deltaLastGp": 0,
         "progress": [
           {
             "gp": "Australia",
@@ -1415,10 +1469,16 @@
             "shortName": "Las Vegas",
             "gain": 10,
             "cumulative": 52
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 0,
+            "cumulative": 52
           }
         ],
         "rank": 10,
-        "leaderGap": -350
+        "leaderGap": -375
       },
       {
         "name": "Arvid Lindblad",
@@ -1553,10 +1613,16 @@
             "shortName": "Las Vegas",
             "gain": 0,
             "cumulative": 38
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 0,
+            "cumulative": 38
           }
         ],
         "rank": 11,
-        "leaderGap": -364
+        "leaderGap": -389
       },
       {
         "name": "Franco Colapinto",
@@ -1564,7 +1630,7 @@
         "team": "Alpine",
         "image": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/F/FRACOL01_Franco_Colapinto/fracol01.png.transform/1col/image.png",
         "points": 35,
-        "deltaLastGp": 8,
+        "deltaLastGp": 0,
         "progress": [
           {
             "gp": "Australia",
@@ -1691,10 +1757,16 @@
             "shortName": "Las Vegas",
             "gain": 8,
             "cumulative": 35
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 0,
+            "cumulative": 35
           }
         ],
         "rank": 12,
-        "leaderGap": -367
+        "leaderGap": -392
       },
       {
         "name": "Oliver Bearman",
@@ -1829,18 +1901,24 @@
             "shortName": "Las Vegas",
             "gain": 0,
             "cumulative": 23
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 0,
+            "cumulative": 23
           }
         ],
         "rank": 13,
-        "leaderGap": -379
+        "leaderGap": -404
       },
       {
         "name": "Gabriel Bortoleto",
         "shortName": "G. Bortoleto",
         "team": "Audi",
         "image": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/G/GABBOR01_Gabriel_Bortoleto/gabbor01.png.transform/1col/image.png",
-        "points": 14,
-        "deltaLastGp": 0,
+        "points": 15,
+        "deltaLastGp": 1,
         "progress": [
           {
             "gp": "Australia",
@@ -1967,10 +2045,16 @@
             "shortName": "Las Vegas",
             "gain": 0,
             "cumulative": 14
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 1,
+            "cumulative": 15
           }
         ],
         "rank": 14,
-        "leaderGap": -388
+        "leaderGap": -412
       },
       {
         "name": "Nico Hülkenberg",
@@ -2105,10 +2189,16 @@
             "shortName": "Las Vegas",
             "gain": 0,
             "cumulative": 14
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 0,
+            "cumulative": 14
           }
         ],
         "rank": 15,
-        "leaderGap": -388
+        "leaderGap": -413
       },
       {
         "name": "Carlos Sainz",
@@ -2116,7 +2206,7 @@
         "team": "Williams",
         "image": "https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/C/CARSAI01_Carlos_Sainz/carsai01.png.transform/1col/image.png",
         "points": 11,
-        "deltaLastGp": 4,
+        "deltaLastGp": 0,
         "progress": [
           {
             "gp": "Australia",
@@ -2243,10 +2333,16 @@
             "shortName": "Las Vegas",
             "gain": 4,
             "cumulative": 11
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 0,
+            "cumulative": 11
           }
         ],
         "rank": 16,
-        "leaderGap": -391
+        "leaderGap": -416
       },
       {
         "name": "Esteban Ocon",
@@ -2381,10 +2477,16 @@
             "shortName": "Las Vegas",
             "gain": 0,
             "cumulative": 7
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 0,
+            "cumulative": 7
           }
         ],
         "rank": 17,
-        "leaderGap": -395
+        "leaderGap": -420
       },
       {
         "name": "Fernando Alonso",
@@ -2519,10 +2621,16 @@
             "shortName": "Las Vegas",
             "gain": 0,
             "cumulative": 7
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 0,
+            "cumulative": 7
           }
         ],
         "rank": 18,
-        "leaderGap": -395
+        "leaderGap": -420
       },
       {
         "name": "Alexander Albon",
@@ -2657,10 +2765,16 @@
             "shortName": "Las Vegas",
             "gain": 0,
             "cumulative": 5
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 0,
+            "cumulative": 5
           }
         ],
         "rank": 19,
-        "leaderGap": -397
+        "leaderGap": -422
       },
       {
         "name": "Ryo Hirakawa",
@@ -2795,10 +2909,16 @@
             "shortName": "Las Vegas",
             "gain": 0,
             "cumulative": 1
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 0,
+            "cumulative": 1
           }
         ],
         "rank": 20,
-        "leaderGap": -401
+        "leaderGap": -426
       },
       {
         "name": "Yuki Tsunoda",
@@ -2933,10 +3053,16 @@
             "shortName": "Las Vegas",
             "gain": 0,
             "cumulative": 1
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 0,
+            "cumulative": 1
           }
         ],
         "rank": 21,
-        "leaderGap": -401
+        "leaderGap": -426
       },
       {
         "name": "Lance Stroll",
@@ -3071,10 +3197,16 @@
             "shortName": "Las Vegas",
             "gain": 0,
             "cumulative": 0
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 0,
+            "cumulative": 0
           }
         ],
         "rank": 22,
-        "leaderGap": -402
+        "leaderGap": -427
       },
       {
         "name": "Sergio Pérez",
@@ -3209,10 +3341,16 @@
             "shortName": "Las Vegas",
             "gain": 0,
             "cumulative": 0
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 0,
+            "cumulative": 0
           }
         ],
         "rank": 23,
-        "leaderGap": -402
+        "leaderGap": -427
       },
       {
         "name": "Valtteri Bottas",
@@ -3347,10 +3485,16 @@
             "shortName": "Las Vegas",
             "gain": 0,
             "cumulative": 0
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 0,
+            "cumulative": 0
           }
         ],
         "rank": 24,
-        "leaderGap": -402
+        "leaderGap": -427
       },
       {
         "name": "Rafael Camara",
@@ -3485,89 +3629,95 @@
             "shortName": "Las Vegas",
             "gain": 0,
             "cumulative": 0
+          },
+          {
+            "gp": "Qatar",
+            "shortName": "Lusail",
+            "gain": 0,
+            "cumulative": 0
           }
         ],
         "rank": 25,
-        "leaderGap": -402
+        "leaderGap": -427
       }
     ],
     "constructors": [
       {
         "team": "Mercedes",
-        "points": 666,
-        "deltaLastGp": 14,
+        "points": 709,
+        "deltaLastGp": 43,
         "rank": 1,
         "leaderGap": 0
       },
       {
         "team": "Ferrari",
-        "points": 517,
-        "deltaLastGp": 7,
+        "points": 531,
+        "deltaLastGp": 14,
         "rank": 2,
-        "leaderGap": -149
+        "leaderGap": -178
       },
       {
         "team": "Red Bull Racing",
-        "points": 440,
-        "deltaLastGp": 25,
+        "points": 456,
+        "deltaLastGp": 16,
         "rank": 3,
-        "leaderGap": -226
+        "leaderGap": -253
       },
       {
         "team": "McLaren",
-        "points": 431,
-        "deltaLastGp": 33,
+        "points": 456,
+        "deltaLastGp": 25,
         "rank": 4,
-        "leaderGap": -235
+        "leaderGap": -253
       },
       {
         "team": "Racing Bulls",
-        "points": 114,
-        "deltaLastGp": 0,
+        "points": 116,
+        "deltaLastGp": 2,
         "rank": 5,
-        "leaderGap": -552
+        "leaderGap": -593
       },
       {
         "team": "Alpine",
         "points": 87,
-        "deltaLastGp": 18,
+        "deltaLastGp": 0,
         "rank": 6,
-        "leaderGap": -579
+        "leaderGap": -622
       },
       {
         "team": "Haas F1 Team",
         "points": 31,
         "deltaLastGp": 0,
         "rank": 7,
-        "leaderGap": -635
+        "leaderGap": -678
       },
       {
         "team": "Audi",
-        "points": 28,
-        "deltaLastGp": 0,
+        "points": 29,
+        "deltaLastGp": 1,
         "rank": 8,
-        "leaderGap": -638
+        "leaderGap": -680
       },
       {
         "team": "Williams",
         "points": 16,
-        "deltaLastGp": 4,
+        "deltaLastGp": 0,
         "rank": 9,
-        "leaderGap": -650
+        "leaderGap": -693
       },
       {
         "team": "Aston Martin",
         "points": 7,
         "deltaLastGp": 0,
         "rank": 10,
-        "leaderGap": -659
+        "leaderGap": -702
       },
       {
         "team": "Cadillac",
         "points": 0,
         "deltaLastGp": 0,
         "rank": 11,
-        "leaderGap": -666
+        "leaderGap": -709
       }
     ]
   },
@@ -3851,8 +4001,12 @@
       "shortName": "Lusail",
       "date": "2026-11-29",
       "isSprint": false,
-      "status": "next",
-      "winner": null
+      "status": "played",
+      "winner": {
+        "name": "Andrea Kimi Antonelli",
+        "team": "Mercedes",
+        "shortName": "A. Kimi Antonelli"
+      }
     },
     {
       "round": 23,
@@ -3860,7 +4014,7 @@
       "shortName": "Yas Marina",
       "date": "2026-12-06",
       "isSprint": false,
-      "status": "upcoming",
+      "status": "next",
       "winner": null
     }
   ]
